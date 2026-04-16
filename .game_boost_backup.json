@@ -1,0 +1,16 @@
+{
+  "stopped_services": [
+    "WbioSrvc",
+    "lfsvc"
+  ],
+  "news_widget": 0,
+  "timestamp": "2026-03-19 14:53:19",
+  "applied": {
+    "kill_apps": true,
+    "stop_services": true,
+    "news_widget": true,
+    "trim_working_sets": true,
+    "flush_ram": true,
+    "clean_junk": true
+  }
+}
